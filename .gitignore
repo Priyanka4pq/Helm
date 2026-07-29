@@ -1,0 +1,36 @@
+# --- Sensitive credentials / secrets ---
+.ssh/
+.kube/
+.aws/
+.config/
+.cache/
+*.pem
+*.key
+*.crt
+*.p12
+id_rsa*
+id_ed25519*
+*.kubeconfig
+kubeconfig
+.env
+.env.*
+*.env
+
+# --- Shell history / local machine junk ---
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.viminfo
+.lesshst
+.wget-hsts
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# --- Logs ---
+*.log
